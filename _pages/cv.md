@@ -24,7 +24,7 @@ Work experience
   * **Supervisors:** Stéphanie BANKHEAD-DRONNET & Aurélien SALLE 
   * **Subject:** Effects of oak decline on canopy-dwelling insects
     * Part 1. Effects of oak decline on the canopy-dwelling insect communities, with a focus on Hymenoptera
-    * Part 2. Spatial distribution and temporal dynamics of oak _Agrilus species_ (Coleoptera: Buprestidae)
+    * Part 2. Spatial distribution and temporal dynamics of oak _Agrilus_ species (Coleoptera: Buprestidae)
     * Part 3. Diversity of the genetic distribution of _Agrilus biguttatus_ (Fabricius), the Oak splendour beetle 
     * Part 4. Flight capacities of _Agrilus_ species
     * Scientific mediation: Participation and volunteering to events to share knowledge with the public.
