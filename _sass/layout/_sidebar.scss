@@ -10,6 +10,12 @@
   -webkit-transform: translate3d(0, 0 , 0);
           transform: translate3d(0, 0 , 0);
 
+  /* Let the sidebar contribute its full height to the page. */
+  position: static;
+  height: auto;
+  bottom: auto;
+  overflow: visible;
+   
   @include clearfix();
   margin-bottom: 1em;
 
