@@ -17,9 +17,10 @@
   /* keep footer in normal document flow so custom widgets do not overlap content */
   height: auto;
 
-   /* keep the footer on the bottom of the page after the main content */
-  position: fixed;
-  bottom: 0;
+  //   I removed this part to ensure that the footer remains at the bottom of the page after the content, rather than being superimposed on other content. 
+  /* keep the footer on the bottom of the page after the main content */
+  // position: fixed;
+  // bottom: 0;
 
   -webkit-animation: intro 0.3s both;
           animation: intro 0.3s both;
